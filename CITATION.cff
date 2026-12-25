@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite this software and credit HistoricalData.net when using its data."
+type: software
+title: "SPY options backtesting in Python with next-session entry and two fill models"
+authors:
+  - name: "HistoricalData.net"
+    website: "https://historicaldata.net/"
+repository-code: "https://github.com/HistoricalData-net/option-backtesting"
+version: "1.0.0"
+date-released: 2026-12-25
+license: MIT

@@ -1,0 +1,178 @@
+{
+  "first": "2022-07-01",
+  "last": "2022-12-30",
+  "sessions": 127,
+  "settings": {
+    "dte": "30",
+    "delta": "0.30",
+    "width": "5",
+    "fee": "0.65",
+    "cash": "100000"
+  },
+  "strategies": {
+    "covered_call": {
+      "bid_ask": {
+        "closed_cycles": 6,
+        "wins": 3,
+        "win_pct": 50.0,
+        "net_pnl_usd": -933.1202,
+        "return_pct": -0.93312,
+        "max_drawdown_pct": -6.196187,
+        "skips": {
+          "no_setup": 0,
+          "entry_quote": 0,
+          "insufficient_cash": 0
+        },
+        "one_sided_leg_marks": {
+          "long_floor": 0,
+          "short_ask": 9
+        },
+        "fees_usd": 3.9,
+        "dividends_usd": 337.7798
+      },
+      "midpoint": {
+        "closed_cycles": 6,
+        "wins": 3,
+        "win_pct": 50.0,
+        "net_pnl_usd": -924.6202,
+        "return_pct": -0.92462,
+        "max_drawdown_pct": -6.193467,
+        "skips": {
+          "no_setup": 0,
+          "entry_quote": 0,
+          "insufficient_cash": 0
+        },
+        "one_sided_leg_marks": {
+          "long_floor": 0,
+          "short_ask": 9
+        },
+        "fees_usd": 3.9,
+        "dividends_usd": 337.7798
+      }
+    },
+    "cash_secured_put": {
+      "bid_ask": {
+        "closed_cycles": 6,
+        "wins": 4,
+        "win_pct": 66.6667,
+        "net_pnl_usd": -842.9,
+        "return_pct": -0.8429,
+        "max_drawdown_pct": -2.58688,
+        "skips": {
+          "no_setup": 0,
+          "entry_quote": 0,
+          "insufficient_cash": 0
+        },
+        "one_sided_leg_marks": {
+          "long_floor": 0,
+          "short_ask": 1
+        },
+        "fees_usd": 3.9,
+        "dividends_usd": 0.0
+      },
+      "midpoint": {
+        "closed_cycles": 6,
+        "wins": 4,
+        "win_pct": 66.6667,
+        "net_pnl_usd": -833.9,
+        "return_pct": -0.8339,
+        "max_drawdown_pct": -2.574376,
+        "skips": {
+          "no_setup": 0,
+          "entry_quote": 0,
+          "insufficient_cash": 0
+        },
+        "one_sided_leg_marks": {
+          "long_floor": 0,
+          "short_ask": 1
+        },
+        "fees_usd": 3.9,
+        "dividends_usd": 0.0
+      }
+    },
+    "put_credit_spread": {
+      "bid_ask": {
+        "closed_cycles": 6,
+        "wins": 3,
+        "win_pct": 50.0,
+        "net_pnl_usd": -654.8,
+        "return_pct": -0.6548,
+        "max_drawdown_pct": -0.899155,
+        "skips": {
+          "no_setup": 1,
+          "entry_quote": 0,
+          "insufficient_cash": 0
+        },
+        "one_sided_leg_marks": {
+          "long_floor": 2,
+          "short_ask": 2
+        },
+        "fees_usd": 7.8,
+        "dividends_usd": 0.0
+      },
+      "midpoint": {
+        "closed_cycles": 6,
+        "wins": 3,
+        "win_pct": 50.0,
+        "net_pnl_usd": -635.8,
+        "return_pct": -0.6358,
+        "max_drawdown_pct": -0.880518,
+        "skips": {
+          "no_setup": 1,
+          "entry_quote": 0,
+          "insufficient_cash": 0
+        },
+        "one_sided_leg_marks": {
+          "long_floor": 2,
+          "short_ask": 2
+        },
+        "fees_usd": 7.8,
+        "dividends_usd": 0.0
+      }
+    },
+    "iron_condor": {
+      "bid_ask": {
+        "closed_cycles": 5,
+        "wins": 2,
+        "win_pct": 40.0,
+        "net_pnl_usd": -170.0,
+        "return_pct": -0.17,
+        "max_drawdown_pct": -0.52162,
+        "skips": {
+          "no_setup": 4,
+          "entry_quote": 0,
+          "insufficient_cash": 0
+        },
+        "one_sided_leg_marks": {
+          "long_floor": 7,
+          "short_ask": 7
+        },
+        "fees_usd": 13.0,
+        "dividends_usd": 0.0
+      },
+      "midpoint": {
+        "closed_cycles": 5,
+        "wins": 2,
+        "win_pct": 40.0,
+        "net_pnl_usd": -139.5,
+        "return_pct": -0.1395,
+        "max_drawdown_pct": -0.415732,
+        "skips": {
+          "no_setup": 4,
+          "entry_quote": 0,
+          "insufficient_cash": 0
+        },
+        "one_sided_leg_marks": {
+          "long_floor": 7,
+          "short_ask": 7
+        },
+        "fees_usd": 13.0,
+        "dividends_usd": 0.0
+      }
+    }
+  },
+  "sample_sha256": {
+    "stocks": "b4510d3ebdd93de0b082890ecdd24f438e21b952979762ee9f96ee6c62e8736f",
+    "options": "8b502cce5d47ab28168547d1b0a750a075204bda7d233bb2c4ddfff58c3f9ac5"
+  }
+}

@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*.zip
+*.csv
+.env
+.venv/
+.ipynb_checkpoints/
+.DS_Store
+cycles.json
+run-*/
