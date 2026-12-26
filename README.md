@@ -2,6 +2,10 @@
 
 How much does a midpoint fill change a historical options backtest? For the same five iron condors in this sample, the simulated loss was **$170.00 at bid/ask** and **$139.50 at midpoint**. The $30.50 difference came entirely from entry prices. Both runs charged the same commissions and used the same expiration payoffs.
 
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HistoricalData-net/option-backtesting/blob/v1.1.0/spy-covered-call.ipynb) [Backtest a SPY covered call in Python](spy-covered-call.ipynb). Choose **Runtime → Run all**. The notebook reads the free samples directly. No local installation or data API key is required.
+
+[Cite this release](CITATION.md) · [BibTeX](citation.bib) · [Version 1.1.0](https://github.com/HistoricalData-net/option-backtesting/releases/tag/v1.1.0)
+
 Run four strategies with Python 3.10+ and two free CSV archives. The command-line engine uses the standard library. It has no broker connection, order submission or API key requirement.
 
 [Walk through the results](walkthrough.ipynb) · [Inspect the JSON](results.json) · [Read the engine](engine.py) · [Review the assumptions](#simulation-rules)

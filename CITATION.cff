@@ -1,11 +1,14 @@
 cff-version: 1.2.0
-message: "Please cite this software and credit HistoricalData.net when using its data."
+message: Please cite the software version and credit the data source separately.
 type: software
-title: "SPY options backtesting in Python with next-session entry and two fill models"
+title: SPY options backtesting in Python with next-session entry and two fill models
 authors:
-  - name: "HistoricalData.net"
-    website: "https://historicaldata.net/"
-repository-code: "https://github.com/HistoricalData-net/option-backtesting"
-version: "1.0.0"
-date-released: 2026-12-25
+- name: HistoricalData.net
+  website: https://historicaldata.net/
+repository-code: https://github.com/HistoricalData-net/option-backtesting
+url: https://github.com/HistoricalData-net/option-backtesting/releases/tag/v1.1.0
+abstract: Simulate four SPY strategies and isolate the contribution of the call premium, exercise payoff and fill assumption
+  in a standalone covered call lesson.
+version: 1.1.0
+date-released: 2026-12-26
 license: MIT
