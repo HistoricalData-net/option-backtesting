@@ -1,6 +1,6 @@
 # Cite this release
 
-HistoricalData.net (2026). *SPY options backtesting in Python with next-session entry and two fill models* (version 1.1.0) [Computer software]. [GitHub release](https://github.com/HistoricalData-net/option-backtesting/releases/tag/v1.1.0).
+HistoricalData.net (2026). *SPY options backtesting in Python with next-session entry and two fill models* (version 1.1.0) [Computer software]. [GitHub release](https://github.com/HistoricalData-net/option-backtesting/releases/tag/v1.1.0). [DOI 10.5281/zenodo.25645693](https://doi.org/10.5281/zenodo.25645693).
 
 [Download BibTeX](citation.bib) · [Citation File Format](CITATION.cff) · [Versioned source](https://github.com/HistoricalData-net/option-backtesting/tree/v1.1.0)
 
@@ -12,6 +12,7 @@ HistoricalData.net (2026). *SPY options backtesting in Python with next-session 
   month = dec,
   howpublished = {GitHub software release},
   note = {Version 1.1.0},
+  doi = {10.5281/zenodo.25645693},
   url = {https://github.com/HistoricalData-net/option-backtesting/releases/tag/v1.1.0}
 }
 ```

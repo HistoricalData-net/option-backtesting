@@ -4,7 +4,7 @@ How much does a midpoint fill change a historical options backtest? For the same
 
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HistoricalData-net/option-backtesting/blob/v1.1.0/spy-covered-call.ipynb) [Backtest a SPY covered call in Python](spy-covered-call.ipynb). Choose **Runtime → Run all**. The notebook reads the free samples directly. No local installation or data API key is required.
 
-[Cite this release](CITATION.md) · [BibTeX](citation.bib) · [Version 1.1.0](https://github.com/HistoricalData-net/option-backtesting/releases/tag/v1.1.0)
+[Cite this release](CITATION.md) · [BibTeX](citation.bib) · [Version 1.1.0](https://github.com/HistoricalData-net/option-backtesting/releases/tag/v1.1.0) · [DOI 10.5281/zenodo.25645693](https://doi.org/10.5281/zenodo.25645693)
 
 Run four strategies with Python 3.10+ and two free CSV archives. The command-line engine uses the standard library. It has no broker connection, order submission or API key requirement.
 
